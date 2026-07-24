@@ -10,4 +10,4 @@ INDEX:-
 6) Function and recurssion 
 7) output in python 
 8)OOPS
-9)OOPS
+THANK YOU 👍🏻
